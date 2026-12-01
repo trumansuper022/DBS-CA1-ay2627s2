@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Write a Review - HydroMax Shop</title>
+  <link rel="stylesheet" href="/product/retrieve/style.css"/>
+  <link rel="stylesheet" href="/review/create/style.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">HydroMax Shop</div>
+    <div class="nav-links">
+      <span class="nav-welcome">Welcome, <strong id="navUsername">User</strong></span>
+      <a href="/product/retrieve" class="nav-link">Products</a>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h1>Write a Review</h1>
+    <p>You may review each product once, after a completed purchase.</p>
+  </div>
+
+  <main class="main-content">
+    <div id="message" class="message hidden" role="status" aria-live="polite"></div>
+    <div class="product-card product-body">
+      <h2 id="productName">Select a product from the Products page</h2>
+      <form id="reviewForm">
+        <label for="rating">Rating</label>
+        <select id="rating" class="filter-select" required>
+          <option value="">Choose a rating</option>
+          <option value="1">1 - Poor</option>
+          <option value="2">2 - Fair</option>
+          <option value="3">3 - Average</option>
+          <option value="4">4 - Good</option>
+          <option value="5">5 - Excellent</option>
+        </select>
+        <label for="reviewText">Your review</label>
+        <textarea id="reviewText" class="search-input" rows="5" required></textarea>
+        <button type="submit" id="submitBtn" class="btn-review">Submit Review</button>
+      </form>
+    </div>
+  </main>
+  <script src="/review/create/script.js"></script>
+</body>
+</html>
