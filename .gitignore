@@ -15,3 +15,6 @@ Thumbs.db
 
 # VS Code settings
 .vscode/
+
+# Local feature screenshots and review evidence (including future features)
+/review/

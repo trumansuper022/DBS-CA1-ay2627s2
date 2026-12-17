@@ -1,0 +1,5 @@
+.main-content { max-width: 800px; }
+#reviewList { display: grid; gap: 20px; }
+#reviewList article { gap: 12px; }
+#reviewList p { white-space: pre-wrap; overflow-wrap: anywhere; }
+#reviewList small { color: #666; }
